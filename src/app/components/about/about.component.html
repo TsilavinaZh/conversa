@@ -1,0 +1,102 @@
+<div class="about-container">
+    <!-- Header -->
+    <section class="about-header fade-in">
+        <h1>About Conversa</h1>
+        <p class="tagline">Simplifying Unit Conversions for Everyone</p>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission slide-up">
+        <div class="mission-content">
+            <h2>Our Mission</h2>
+            <p>
+                Conversa was created with a simple goal: to make unit conversions fast, accurate, and accessible to
+                everyone.
+                Whether you're a student, professional, or just someone who needs to convert units quickly,
+                we've designed Conversa to be your go-to tool.
+            </p>
+            <p>
+                We believe that powerful tools should be simple to use. That's why we've focused on creating
+                a clean, intuitive interface that gets out of your way and lets you focus on what matters.
+            </p>
+        </div>
+        <div class="mission-image">
+            <div class="stats-grid">
+                <div *ngFor="let stat of stats; let i = index" class="stat-card"
+                    [style.animation-delay]="(i * 0.1) + 's'">
+                    <div class="stat-value">{{ stat.value }}</div>
+                    <div class="stat-label">{{ stat.label }}</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="why-conversa">
+        <h2 class="section-title fade-in">Why Choose Conversa?</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card slide-up" style="animation-delay: 0s;">
+                <div class="benefit-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <h3>Lightning Fast</h3>
+                <p>Instant conversions with real-time results as you type.</p>
+            </div>
+            <div class="benefit-card slide-up" style="animation-delay: 0.1s;">
+                <div class="benefit-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="6"></circle>
+                        <circle cx="12" cy="12" r="2"></circle>
+                    </svg>
+                </div>
+                <h3>Precise & Accurate</h3>
+                <p>Industry-standard conversion formulas ensure accuracy.</p>
+            </div>
+            <div class="benefit-card slide-up" style="animation-delay: 0.2s;">
+                <div class="benefit-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                    </svg>
+                </div>
+                <h3>Beautiful Design</h3>
+                <p>Modern, clean interface that's a pleasure to use.</p>
+            </div>
+            <div class="benefit-card slide-up" style="animation-delay: 0.3s;">
+                <div class="benefit-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                        <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                    </svg>
+                </div>
+                <h3>Responsive</h3>
+                <p>Works seamlessly on desktop, tablet, and mobile devices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team fade-in">
+        <h2 class="section-title">Our Team</h2>
+        <div class="team-grid">
+            <div *ngFor="let member of team" class="team-card">
+                <div class="team-avatar">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+                <h3>{{ member.name }}</h3>
+                <p class="team-role">{{ member.role }}</p>
+                <p class="team-description">{{ member.description }}</p>
+            </div>
+        </div>
+    </section>
+</div>

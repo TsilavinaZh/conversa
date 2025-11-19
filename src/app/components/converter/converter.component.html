@@ -1,0 +1,69 @@
+<div class="converter-page">
+    <div class="page-header fade-in">
+        <h1>Unit Converter</h1>
+    </div>
+
+    <div class="converter-container">
+        <div class="category-selector">
+            <button *ngFor="let cat of categories; let i = index" [class.active]="selectedCategory === cat.id"
+                (click)="selectCategory(cat.id)" class="category-btn">
+                <span class="category-icon">
+                    <svg *ngIf="i === 0" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="21" y1="10" x2="3" y2="10"></line>
+                        <line x1="21" y1="6" x2="3" y2="6"></line>
+                        <line x1="21" y1="14" x2="3" y2="14"></line>
+                        <line x1="21" y1="18" x2="3" y2="18"></line>
+                    </svg>
+                    <svg *ngIf="i === 1" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg>
+                    <svg *ngIf="i === 2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path>
+                    </svg>
+                    <svg *ngIf="i === 3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                        </path>
+                    </svg>
+                </span>
+                <span class="category-name">{{ cat.name }}</span>
+            </button>
+        </div>
+
+        <div class="conversion-card">
+            <div class="input-group">
+                <label>From</label>
+                <div class="input-wrapper">
+                    <input type="number" [(ngModel)]="fromValue" (ngModelChange)="onFromValueChange()" placeholder="0">
+                    <select [(ngModel)]="fromUnit" (ngModelChange)="onUnitChange()">
+                        <option *ngFor="let unit of units" [value]="unit.code">
+                            {{ unit.name }} ({{ unit.code }})
+                        </option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="swap-container">
+                <button class="swap-btn" (click)="swapUnits()" title="Swap units">
+                    ⇅
+                </button>
+            </div>
+
+            <div class="input-group">
+                <label>To</label>
+                <div class="input-wrapper">
+                    <input type="number" [value]="toValue | number:'1.0-4'" readonly class="readonly-input">
+                    <select [(ngModel)]="toUnit" (ngModelChange)="onUnitChange()">
+                        <option *ngFor="let unit of units" [value]="unit.code">
+                            {{ unit.name }} ({{ unit.code }})
+                        </option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

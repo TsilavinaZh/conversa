@@ -1,59 +1,73 @@
-# Conversa
+<div align="center">
+  <img src="public/assets/images/logo.png" alt="Conversa Logo" width="300">
+  
+  # Conversa
+  
+  ### Advanced Unit Converter
+  
+  [![Angular](https://img.shields.io/badge/Angular-20.3-red?logo=angular)](https://angular.io/)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue?logo=typescript)](https://www.typescriptlang.org/)
+  [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+  
+</div>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.10.
 
-## Development server
+---
 
-To start a local development server, run:
+## 🎯 About
 
-```bash
-ng serve
-```
+**Conversa** is a modern, fast, and intuitive unit converter web application built with Angular. It provides seamless conversion between various units including length, weight, temperature, and digital storage with a beautiful and responsive user interface.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Why Conversa?
 
-## Code scaffolding
+- ⚡ **Lightning Fast** - Instant conversions with real-time results
+- 🎯 **Precise & Accurate** - Industry-standard conversion formulas
+- 🎨 **Beautiful Design** - Modern, clean interface with smooth animations
+- 📱 **Responsive** - Works perfectly on desktop, tablet, and mobile
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## ✨ Features
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Unit Categories
 
-```bash
-ng generate --help
-```
+- **📏 Length Conversion**
+  - Meters, Kilometers, Centimeters, Millimeters
+  - Miles, Yards, Feet, Inches
 
-## Building
+- **⚖️ Weight Conversion**
+  - Kilograms, Grams, Milligrams
+  - Pounds, Ounces
 
-To build the project run:
+- **🌡️ Temperature Conversion**
+  - Celsius, Fahrenheit, Kelvin
 
-```bash
-ng build
-```
+- **💾 Digital Storage Conversion**
+  - Bytes, Kilobytes, Megabytes, Gigabytes, Terabytes
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
-## Running unit tests
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## 📸 Screenshots
 
-```bash
-ng test
-```
+### Landing Page
+![Landing Page](public/assets/images/home.png)
 
-## Running end-to-end tests
+### Converter Page
+![Converter Page](public/assets/images/converse.png)
 
-For end-to-end (e2e) testing, run:
 
-```bash
-ng e2e
-```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
-## Additional Resources
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 👥 Authors
+
+- **Tendry Tsilavina** - *Lead Developer* - Full-stack developer with expertise in Angular and TypeScript
+- **Fitiana** - *Developer* - Passionate about creating beautiful and intuitive user experiences
+
+
+<div align="center">
+  
+  **Made with ❤️ by the Conversa Team**
+
+  
+</div>
